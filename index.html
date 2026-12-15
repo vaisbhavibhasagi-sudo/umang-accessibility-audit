@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UMANG Accessibility Audit Workspace</title>
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">A</span><div><strong>AuditDesk</strong><small>Accessibility workspace</small></div></div>
+    <span class="tag">INTERNSHIP TASK 02</span>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">PUBLIC SERVICE WEBSITE AUDIT</p>
+      <h1>UMANG Accessibility Baseline</h1>
+      <p class="lead">A simple workspace to track your manual accessibility checks and repository documentation.</p>
+      <a class="primary-link" href="https://web.umang.gov.in/" target="_blank" rel="noopener">Open official UMANG website ↗</a>
+    </section>
+    
+<section class="stats" aria-label="Audit summary">
+  <article><span class="stat" id="total">5</span><span>Checks completed</span></article>
+  <article><span class="stat" id="pending">0</span><span>Pending verification</span></article>
+  <article><span class="stat" id="server-status">Checking…</span><span>Local server</span></article>
+</section>
+
+<section class="panel">
+  <div class="panel-heading">
+    <div>
+      <p class="eyebrow">AUDIT CHECKLIST</p>
+      <h2>Audit findings</h2>
+    </div>
+    <span class="pill">Manual review</span>
+  </div>
+
+  <div class="checklist">
+    <div class="check"><span>01</span><div><strong>Keyboard navigation</strong><small>WCAG 2.1.1 · Enter key activation needs further verification.</small></div><em>Potential issue</em></div>
+    <div class="check"><span>02</span><div><strong>Image alternative text</strong><small>WCAG 1.1.1 · Selected banner image has empty alt text.</small></div><em>Issue observed</em></div>
+    <div class="check"><span>03</span><div><strong>Text contrast</strong><small>WCAG 1.4.3 · Selected heading passed with 7.16:1 contrast.</small></div><em>Pass</em></div>
+    <div class="check"><span>04</span><div><strong>Heading structure</strong><small>WCAG 1.3.1 · H1 and H2 found; full hierarchy needs review.</small></div><em>Partially verified</em></div>
+    <div class="check"><span>05</span><div><strong>Form labels</strong><small>WCAG 3.3.2 · Search input appears to rely on placeholder text.</small></div><em>Potential issue</em></div>
+  </div>
+</section>
+
+    <footer>Local audit workspace · HTML, CSS, JavaScript & Node.js</footer>
+  </main>
+  <script src="/src/app.js"></script>
+</body>
+</html>

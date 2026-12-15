@@ -1,0 +1,6 @@
+ID,Area,WCAG Reference,Page Tested,Test Method,Status,Observed Result,Evidence Screenshot,Severity
+UM-001,Keyboard navigation,WCAG 2.1.1,UMANG Search,Keyboard Tab and Enter,Potential issue,"Focus outline appeared around the results container, but Enter did not activate the result; mouse click worked.",,Needs verification
+UM-002,Image alternative text,WCAG 1.1.1,UMANG Homepage,Chrome Accessibility panel,Issue observed,"Selected banner image has empty alt text, confirmed in Chrome Accessibility panel.",,Needs assessment
+UM-003,Text contrast,WCAG 1.4.3,UMANG Homepage,Contrast measurement,Pass - selected heading,"Blue text (#00599F) on white background (#FFFFFF) gives a contrast ratio of 7.16:1.",,Not applicable
+UM-004,Heading structure,WCAG 1.3.1,UMANG Homepage,Visual inspection,Partially verified,"H1 and H2 elements are present. The Departments/Entities section text was found inside a paragraph tag. Full heading hierarchy needs further review.",,Needs assessment
+UM-005,Form labels and instructions,WCAG 3.3.2,UMANG Search,Chrome Accessibility panel,Potential issue,"Computed name is Search In UMANG, but no associated label, aria-label or aria-labelledby is specified. The name appears to come from the placeholder.",,Needs assessment
